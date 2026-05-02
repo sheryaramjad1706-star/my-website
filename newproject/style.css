@@ -1,0 +1,419 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: rgb(31, 28, 28);
+    color: white;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: black;
+    height: 70px;
+    width: 100%;
+}
+.navlogo{
+    width: 150px;
+}
+.menu ul{
+    display: flex;
+    justify-content:space-around ;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+    gap: 30px;
+    list-style: none;
+
+}
+.menu a{
+    text-decoration: none;
+    color: white;
+    font-size: small;
+    font-family: sans-serif;
+}
+.menu a:hover{
+    filter: brightness(1.2);    
+
+}
+.navbtn{
+    background-color: rgb(158, 18, 18);
+    color: white;
+    padding: 8px 15px;
+    border: none;
+}
+.navbtn:hover{
+ filter: brightness(1.2);
+}
+.herosec {
+    background-image: url('Widebody Dodge Hellcat.jpg');
+    height: 90vh; /* Thora bara height */
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center; 
+}
+
+.herocont {
+    padding-left: 10%; /* Image ki tarah left se space */
+    width: 100%;
+}
+
+/* Typography like the reference image */
+.herocont p {
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.herocont h1 {
+    font-size: 80px; 
+    line-height: 0.9;
+    margin: 0;
+    font-weight: 900;
+    font-family: 'Impact', sans-serif; 
+}
+
+.red-text {
+    color: rgb(158, 18, 18);
+}
+
+.hero-desc {
+    font-size: 18px !important;
+    font-style: normal !important;
+    text-transform: none !important;
+    margin-top: 20px;
+    font-weight: 400 !important;
+    color: #ccc;
+}
+
+/* Buttons Styling */
+.hero-btns {
+    margin-top: 30px;
+}
+
+.primary {
+    background-color: rgb(158, 18, 18);
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.secondary {
+    background-color: transparent;
+    color: white;
+    padding: 15px 35px;
+    border: 1px solid white;
+    margin-left: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary:hover, .secondary:hover {
+    filter: brightness(1.3);
+    transform: scale(1.05);
+}
+.h1{
+    padding: 10px;
+}
+.red-text{
+    color: rgb(158, 18, 18);
+}
+.inventory-section {
+    background-color: #1a1a1a;
+    padding: 50px 5%;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Mobile friendly */
+}
+
+.car-card {
+    background-color: #111;
+    width: 350px;
+    border: 1px solid #333;
+    transition: transform 0.3s ease;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+}
+
+.image-box {
+    position: relative;
+    width: 100%;
+    height: 200px;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #b21818;
+    color: white;
+    padding: 5px 12px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.car-year {
+    color: #b21818;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.car-name {
+    font-size: 20px;
+    font-family: 'Impact', sans-serif;
+    letter-spacing: 1px;
+    margin: 5px 0 20px 0;
+    color: white;
+}
+
+.car-specs {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #333;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.car-specs div span {
+    font-size: 14px;
+    font-weight: bold;
+    display: block;
+}
+
+.car-specs div p {
+    font-size: 10px;
+    color: #888;
+    margin: 2px 0 0 0;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.view-link {
+    color: #b21818;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+.yourride{
+    display: flex;
+    background-color: black;
+    min-height: 100vh;
+}
+
+
+.leftside{
+    width: 50%;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+
+.imgcont{
+    width: 50%;
+}
+
+.maindivimg{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.ridecont p{
+    font-size:20px;
+    color: gray;
+}
+
+.ridecont h1{
+    font-size: 80px;
+    line-height: 0.9;
+    font-weight: 900;
+    margin: 0;
+}
+
+
+.maindiv{
+    margin-top: 30px;
+}
+
+.contdiv{
+    margin-bottom: 25px;
+    border-top: 1px solid #222;
+    padding-top: 20px;
+}
+
+.maindiv h3{
+    font-size: 18px;
+    color: white;
+}
+
+.maindiv p{
+    font-size: 14px;
+    color: gray;
+    line-height: 1.5; 
+}
+.contact-sec {
+  background-color: black;
+  padding: 50px 25px; 
+  color: white;
+  margin-top: 30px;
+}
+
+/* Ye container dono parts ko side-by-side rakhta hai */
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.contact-info {
+  width: 45%;
+}
+
+.form-wrapper {
+  width: 50%;
+}
+
+.title {
+  color: rgb(202, 34, 34); 
+  font-weight: 200;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.info h1 {
+  font-size: 40px; 
+  font-weight: 900;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+.info-items h4 {
+  font-size: 14px;
+  font-weight: 900;
+  font-family: Arial, sans-serif;
+  color: red;
+  margin-bottom: 5px;
+  margin-top: 20px;
+}
+
+.info-items p {
+  line-height: 1.3;
+  font-weight: 100;
+  font-family: sans-serif;
+  margin: 0;
+}
+
+
+.input-group {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.field {
+  flex: 1;
+}
+
+label {
+  display: block;
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  background: #111;
+  border: 1px solid #333;
+  color: white;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+button {
+  background-color: rgb(202, 34, 34);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+.footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: #111;
+    color: #fff;
+    padding: 50px 80px;
+}
+.footer-logo img {
+    width: 140px;
+    margin-bottom: 15px;
+}
+.footer-logo p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #bbb;
+}
+.footer h4 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #9e2b2b;
+}
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+.footer ul li {
+    margin-bottom: 10px;
+}
+.footer ul li a {
+    text-decoration: none;
+    color: #bbb;
+    font-size: 14px;
+    transition: 0.3s;
+}
